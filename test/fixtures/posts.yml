@@ -1,0 +1,9 @@
+one:
+  title: Primer post de prueba
+  body: Este post permite probar la vista de detalle.
+  author_name: Profe
+
+two:
+  title: Segundo post de prueba
+  body: Este post permite probar la lista.
+  author_name: Estudiante
